@@ -1,1 +1,1 @@
-import initSqlite from "./sqlite3.mjs"
+import sqlite3InitModule from "./sqlite3.mjs";
